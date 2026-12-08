@@ -1,5 +1,3 @@
-#!/usr/bin/env fish
-
 echo "Binary Converter Tool"
 echo "-----------"
 echo ""

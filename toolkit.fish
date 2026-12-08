@@ -1,4 +1,4 @@
-#!/usr/bin/env fish
+#!/usr/bin/env -S fish
 set dir (dirname (status -f))
 set tools "$dir/tools"
 if not test -d "$tools"

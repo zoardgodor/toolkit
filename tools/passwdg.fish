@@ -1,5 +1,3 @@
-#!/usr/bin/env fish
-
 function clipboard
     if type -q wl-copy
         echo $passwd | wl-copy
