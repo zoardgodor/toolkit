@@ -7,6 +7,13 @@ echo "No choice entered"
 sleep 3
 exit
 end
+
+if test "$choice" != "bd" -a "$choice" != "db" -a "$choice" != "bh" -a "$choice" != "hb"
+echo "Invalid choice"
+sleep 3
+exit
+end
+
 if test "$choice" = "bd"
     read -P "Enter binary number: " binary
     if test -z "$binary"
