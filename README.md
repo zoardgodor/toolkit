@@ -65,6 +65,8 @@ First, you need to specify the password length. Then, it will ask what character
 
 Just an image of Tux in the terminal...
 
+## hashtool
+
 ## About
 This script is written by Zoárd Gódor
 
