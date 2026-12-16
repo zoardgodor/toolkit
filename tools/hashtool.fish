@@ -1,5 +1,3 @@
-# hash tool
-
 if not type -q sha256sum
     echo "sha256sum not found. Please install coreutils."
     exit

@@ -67,6 +67,79 @@ Just an image of Tux in the terminal...
 
 ## hashtool
 
+You need to install coreutils:
+
+Debian:
+```bash
+sudo apt install coreutils
+```
+
+Fedora:
+```bash
+sudo dnf install coreutils
+```
+
+Arch:
+```bash
+sudo pacman -S coreutils
+```
+
+First, a menu will appear. You will need to choose one option. (If you type "q" it will exit)
+
+Options:
+
+*SHA256:*
+
+Here you need to provide a file path, and the script will output its SHA256 hash.
+
+*SHA256 compare:*
+
+Here you need to provide a file path, and a SHA256 hash to compare. The script will output is the two hashes are the same or not.
+
+*SHA1:*
+
+Here you need to provide a file path, and the script will output its SHA1 hash.
+
+*SHA1 compare:*
+
+Here you need to provide a file path, and a SHA1 hash to compare. The script will output is the two hashes are the same or not.
+
+*SHA512:*
+
+Here you need to provide a file path, and the script will output its SHA512 hash.
+
+*SHA512 compare:*
+
+Here you need to provide a file path, and a SHA512 hash to compare. The script will output is the two hashes are the same or not.
+
+*Compare 2 files by hash:*
+
+You will need to provide two files, and the script will check (with SHA256 hash) is the two files are the same.
+
+## Timetool
+
+With this tool you can perform time-related calculations, such as time conversions, or addition/subtraction of time.
+
+*Time unit converter:*
+
+First, you will need to enter a time value (you can use d, h, m, s, ms) (e.g., 2h, 2000ms, 5d, 20m)
+
+After that you will need to enter a unit to convert (e.g., d, h, m, s, ms)
+
+The script will output the conversion
+
+*Time calculator:*
+
+(e.g., 2h 30m 50s + 1h 58m 0s)
+
+First, you must enter the first time expression (e.g., 2h 30m 50s). (Important: you must provide all three values. For example, if you only want to enter 20 minutes, you must format it as follows: 0h 20m 0s.)
+
+After that you will need to enter the operator (+, -): " op
+
+After that you will need another time expression.
+
+After this, the script outputs the result.
+
 ## About
 This script is written by Zoárd Gódor
 
