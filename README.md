@@ -167,7 +167,17 @@ Generates a QR code from the entered text
 
 Generates a QR code from the entered URL
 
-# Ide kell még mindenmas adat a tobbirol!!!!!
+*Contact*
+
+Gerenates a QR code from the entered contact informations (name, phone number, email)
+
+*Phone*
+
+Generates a QR code from the entered phone number.
+
+*Email*
+
+Generates a QR code from the entered email.
 
 ## porttool
 
