@@ -140,7 +140,68 @@ After that you will need another time expression.
 
 After this, the script outputs the result.
 
+## qrcode
+
+You need to install qrencode to use this tool:
+
+Debian:
+```bash
+sudo apt update && sudo apt install qrencode
+```
+
+Fedora:
+```bash
+sudo dnf install qrencode
+```
+
+Arch linux:
+```bash
+sudo pacman -S qrencode
+```
+
+*Text*
+
+Generates a QR code from the entered text
+
+*URL*
+
+Generates a QR code from the entered URL
+
+# Ide kell még mindenmas adat a tobbirol!!!!!
+
+## porttool
+
+You need to install lsof to use this tool:
+
+Debian:
+```bash
+sudo apt update && sudo apt install lsof
+```
+
+Fedora:
+```bash
+sudo dnf install lsof
+```
+
+Arch linux:
+```bash
+sudo pacman -S lsof
+```
+
+There are 3 options:
+
+1. See which program is using a specific port
+
+You will need to enter a port number, and the script will shows which program uses it
+
+2. See all programs using ports
+
+The script will shows which ports are used by which programes
+
+3. Free up a port by killing the program using it
+
+You will need to enter a port number, the program will show which program are using it, and if you want, the script will kill the program to free up the port.
+
+
 ## About
 This script is written by Zoárd Gódor
-
-If you have your own ideas for tools, feel free to submit a pull request. And your name can be added down here, if you’d like:
