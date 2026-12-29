@@ -212,6 +212,17 @@ The script will shows which ports are used by which programes
 
 You will need to enter a port number, the program will show which program are using it, and if you want, the script will kill the program to free up the port.
 
+## ping
+
+You need to enter one or more URLs or IP addresses, separated by spaces.
+
+The script will then ping all the URLs and IP addresses.
+
+## filesend
+
+You will need to enter a file path, and the script will start an HTTP server using Python, making the file accessible over the network. The script will display the HTTP address.
+
+But first, if you enter home, instead of a file path, the script will serve the whole home directory.
 
 ## About
 This script is written by Zoárd Gódor
