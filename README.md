@@ -224,5 +224,15 @@ You will need to enter a file path, and the script will start an HTTP server usi
 
 But first, if you enter home, instead of a file path, the script will serve the whole home directory.
 
+## clip
+
+Run the tool once, and it will be installed in the path. After installation, run it from the terminal like this: '(COMMAND) | clip'
+
+This copies the provided command's output to the clipboard
+
+E.g.: echo "Hello World!" | clip
+
+If you want to delete it from the path, just run it from the toolkit and type 'del'
+
 ## About
 This script is written by Zoárd Gódor
