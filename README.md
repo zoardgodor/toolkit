@@ -234,5 +234,11 @@ E.g.: echo "Hello World!" | clip
 
 If you want to delete it from the path, just run it from the toolkit and type 'del'
 
+## extract
+
+Start the tool and it will install all necessary packages. Then enter a compressed file, then the location where to extract it. (If you leave the latter blank, it will create a folder with the name of the file in the home directory and extract it there.)
+
+After that, the tool checks, what is the file format, and extract it with the right command.
+
 ## About
 This script is written by Zoárd Gódor
