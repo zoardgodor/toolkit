@@ -33,11 +33,11 @@ if not type -q jq
         echo "Installing jq..."
         set distro (string split ' ' (cat /etc/os-release | grep '^ID=' | cut -d '=' -f 2))
         if test "$distro[1]" = "ubuntu" -o "$distro[1]" = "debian"
-        sudo apt update && sudo apt install jq -y
+            sudo apt update && sudo apt install jq -y
         else if test "$distro[1]" = "fedora"
-        sudo dnf install jq -y
+            sudo dnf install jq -y
         else if test "$distro[1]" = "arch"
-        sudo pacman -S jq --noconfirm
+            sudo pacman -S jq --noconfirm
         else
             echo "Unsupported distribution. Please install jq manually."
             sleep 4

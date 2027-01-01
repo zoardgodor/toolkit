@@ -1,18 +1,5 @@
 #!/usr/bin/env fish
 
-# extraxt any file to a directory
-
-# if type -q apt
-#     sudo apt update && sudo apt install unzip tar xz-utils bzip2 gzip 7zip unrar zstd
-# else if type -q dnf
-#     sudo dnf install unzip tar xz bzip2 gzip p7zip unrar zstd
-# else if type -q pacman
-#     sudo pacman -S unzip tar xz bzip2 gzip p7zip unrar zstd
-# else
-# echo "Failed"
-#     exit
-# end
-
 if not type -q unzip
     read -P "unzip is not installed. Do you want to install it? (y/n) " unzip
     if test -z "$unzip"
