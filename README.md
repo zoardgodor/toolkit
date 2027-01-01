@@ -240,5 +240,9 @@ Start the tool and it will install all necessary packages. Then enter a compress
 
 After that, the tool checks, what is the file format, and extract it with the right command.
 
+## wifi-info
+
+Shows informations about the wi-fi connection.
+
 ## About
 This script is written by Zoárd Gódor
